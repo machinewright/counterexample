@@ -175,3 +175,9 @@ svg [hidden] { display: none; }
 .shares .plus { color: var(--muted); font-size: 12px; }
 .shares tr.lost td { background: #f6e3de; }
 @media (max-width: 520px) { .shares th, .shares td { padding-left: 6px; } .shares th { font-size: 11px; } }
+
+/* Windows contrast themes drop backgrounds and shadows: mark the chosen button, keep drawings made of backgrounds. */
+@media (forced-colors: active) {
+  button[aria-current="true"], button[aria-pressed="true"] { outline: 3px solid Highlight; outline-offset: -3px; }
+  .track, .bar { forced-color-adjust: none; } .track { color: #1f2430; }
+}
